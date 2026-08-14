@@ -1,0 +1,145 @@
+{
+  "name": "RoboMaster 比赛规则知识库",
+  "description": "RM机甲大师赛规则文档知识库，包含25赛季和26赛季的规则手册、制作规范、参赛手册、裁判系统协议等",
+  "updated": "2026-07-30",
+  "seasons": {
+    "25": {
+      "year": 2025,
+      "label": "2025赛季",
+      "documents": [
+        {
+          "file": "RoboMaster 2025 机甲大师超级对抗赛比赛规则手册V2.1.0（20250802）.txt",
+          "pdf": "RoboMaster 2025 机甲大师超级对抗赛比赛规则手册V2.1.0（20250802）.pdf",
+          "type": "rulebook",
+          "name": "超级对抗赛比赛规则手册",
+          "name_en": "Competition Rules Manual",
+          "version": "V2.1.0",
+          "date": "2025-08-02",
+          "scope": "全国总决赛",
+          "description": "核心比赛规则文档，包含比赛机制、场地、机器人属性、判罚、经验体系等所有规则"
+        },
+        {
+          "file": "RoboMaster 2025 机甲大师高校系列赛机器人制作规范手册V2.0.0（20250620）.txt",
+          "pdf": "RoboMaster 2025 机甲大师高校系列赛机器人制作规范手册V2.0.0（20250620）.pdf",
+          "type": "specification",
+          "name": "机器人制作规范手册",
+          "name_en": "Robot Construction Specification Manual",
+          "version": "V2.0.0",
+          "date": "2025-06-20",
+          "scope": "全赛季",
+          "description": "机器人制作技术规范，包含机械、电子、软件、安全等制作要求"
+        },
+        {
+          "file": "RoboMaster 2025机甲大师超级对抗赛·全国总决赛参赛手册V2.0.0（20250704）.txt",
+          "pdf": "RoboMaster 2025机甲大师超级对抗赛·全国总决赛参赛手册V2.0.0（20250704）.pdf",
+          "type": "guide",
+          "name": "全国总决赛参赛手册",
+          "name_en": "National Finals Participation Manual",
+          "version": "V2.0.0",
+          "date": "2025-07-04",
+          "scope": "全国总决赛",
+          "description": "全国总决赛参赛指引，包含赛程安排、场地信息、报到流程等"
+        },
+        {
+          "file": "RoboMaster 裁判系统串口协议附录 V1.9.0（20250703）.txt",
+          "pdf": "RoboMaster 裁判系统串口协议附录 V1.9.0（20250703）.pdf",
+          "type": "protocol",
+          "name": "裁判系统串口协议附录",
+          "name_en": "Referee System Serial Protocol Appendix",
+          "version": "V1.9.0",
+          "date": "2025-07-03",
+          "scope": "全赛季",
+          "description": "裁判系统串口通信协议，包含数据格式、指令集、交互逻辑等"
+        },
+        {
+          "file": "97edbeda1de3e1732880441254978001.txt",
+          "pdf": "97edbeda1de3e1732880441254978001.pdf",
+          "type": "amendment",
+          "name": "2025赛季规则修订补充",
+          "name_en": "2025 Season Rule Amendment",
+          "version": "N/A",
+          "date": "2024",
+          "scope": "全赛季",
+          "description": "基于V1.0.0的规则修订补充，新增无线充电装置等机制"
+        }
+      ]
+    },
+    "26": {
+      "year": 2026,
+      "label": "2026赛季",
+      "documents": [
+        {
+          "file": "RoboMaster 2026 机甲大师超级对抗赛比赛规则手册V2.1.0（20260716）.txt",
+          "pdf": "RoboMaster 2026 机甲大师超级对抗赛比赛规则手册V2.1.0（20260716）.pdf",
+          "type": "rulebook",
+          "name": "超级对抗赛比赛规则手册",
+          "name_en": "Competition Rules Manual",
+          "version": "V2.1.0",
+          "date": "2026-07-16",
+          "scope": "全国总决赛",
+          "description": "核心比赛规则文档，包含比赛机制、场地、机器人属性、判罚、经验体系等所有规则"
+        },
+        {
+          "file": "RoboMaster 2026 机甲大师高校系列赛机器人制作规范手册V2.0.0（20260626）.txt",
+          "pdf": "RoboMaster 2026 机甲大师高校系列赛机器人制作规范手册V2.0.0（20260626）.pdf",
+          "type": "specification",
+          "name": "机器人制作规范手册",
+          "name_en": "Robot Construction Specification Manual",
+          "version": "V2.0.0",
+          "date": "2026-06-26",
+          "scope": "全赛季",
+          "description": "机器人制作技术规范，包含机械、电子、软件、安全等制作要求"
+        },
+        {
+          "file": "RoboMaster 2026 机甲大师超级对抗赛·全国总决赛参赛手册V2.1.0（20260716）.txt",
+          "pdf": "RoboMaster 2026 机甲大师超级对抗赛·全国总决赛参赛手册V2.1.0（20260716）.pdf",
+          "type": "guide",
+          "name": "全国总决赛参赛手册",
+          "name_en": "National Finals Participation Manual",
+          "version": "V2.1.0",
+          "date": "2026-07-16",
+          "scope": "全国总决赛",
+          "description": "全国总决赛参赛指引，包含赛程安排、场地信息、报到流程等"
+        },
+        {
+          "file": "RoboMaster 2026 机甲大师高校系列赛通信协议 V2.0.0（20260626）.txt",
+          "pdf": "RoboMaster 2026 机甲大师高校系列赛通信协议 V2.0.0（20260626）.pdf",
+          "type": "protocol",
+          "name": "通信协议",
+          "name_en": "Communication Protocol",
+          "version": "V2.0.0",
+          "date": "2026-06-26",
+          "scope": "全赛季",
+          "description": "高校系列赛通信协议，包含选手端与裁判系统的通信规范"
+        }
+      ]
+    },
+    "27": {
+      "year": 2027,
+      "label": "2027赛季",
+      "documents": [
+        {
+          "file": "RoboMaster 2027 规则亮点发布会（20260814）.txt",
+          "pdf": "（来源：官方发布会PPT，pan-sec.djicorp.com/s/Tmw3qxmykPoSnF8）",
+          "type": "amendment",
+          "name": "2027赛季规则亮点发布会",
+          "name_en": "2027 Season Rule Highlights Announcement",
+          "version": "亮点发布",
+          "date": "2026-08-14",
+          "scope": "全赛季（亮点预告，正式规则待发布）",
+          "description": "2027赛季规则亮点预告：新增重装机器人（工程+英雄合并）、空中机器人小型化（机库+4架集群）、飞坡改隧道、制高点、底盘功率定义修改、战场控制机制研讨等。注意：部分内容为实验性研讨，正式规则以发布为准。"
+        }
+      ],
+      "note": "27赛季正式规则文档尚未发布。已收录2026-08-14官方发布会PPT要点。正式PDF发布后放入 rules/doc/27/ 目录，运行 import.py 27 导入。"
+    }
+  },
+  "document_types": {
+    "rulebook": "比赛规则手册 - 核心比赛机制、判罚、场地、机器人属性等",
+    "specification": "机器人制作规范手册 - 技术规格、制作要求",
+    "guide": "参赛手册 - 赛程、报到、场地指引",
+    "protocol": "通信协议 - 接口规范、数据格式",
+    "amendment": "规则修订/补充文档"
+  },
+  "knowledge_base_path": "C:\\Users\\delta\\.local\\share\\opencode\\rm_knowledge",
+  "source_path": "\\\\wsl$\\Ubuntu-26.04\\home\\delta\\rules\\doc"
+}
